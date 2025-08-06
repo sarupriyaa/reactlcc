@@ -25,7 +25,7 @@ const Login = () => {
     <div className='div1'>
     <img className='imaage' width={150} height={150} src="https://images.unsplash.com/photo-1575936123452-b67c3203c357?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8aW1hZ2V8ZW58MHx8MHx8fDA%3D" alt="" />
     <form onSubmit={formik.handleSubmit}>
-        {/* <label htmlFor="userName">Us</label> */}
+        <label htmlFor="userName">Username</label>
         <input type="text" name="userName" id="userName" placeholder='userName'
         onChange={formik.handleChange}
         onBlur={formik.handleBlur}
@@ -33,7 +33,7 @@ const Login = () => {
         {formik.touched.userName && formik.errors.userName ? (
             <div className='error'>{formik.errors.userName}</div>
         ) : null}
-
+        <label htmlFor="password">Password</label>
          <input type="text" name="password" id="password" placeholder='password'
         onChange={formik.handleChange}
         onBlur={formik.handleBlur}
