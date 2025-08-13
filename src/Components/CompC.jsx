@@ -5,7 +5,7 @@ const CompC = (props) => {
   return (
     <div> 
    <h1>{props.data}</h1>
-   <NepaliDateSelector
+   {/* <NepaliDateSelector
                 value={date}
                 onChange={setDate}
                 options={{ calenderLocale: "ne", valueLocale: "en" }}
@@ -15,7 +15,7 @@ const CompC = (props) => {
                     fontSize: 18,
                     textAlign: "center",
                 }}
-            />
+            /> */}
             <div style={{ marginTop: 16 }}>
                 <div>
                     Selected Date (BS): <b>{date}</b>

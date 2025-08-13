@@ -1,7 +1,20 @@
 import Movies from "../data/Movies";
 import Card from "../Components/Card";
+import { useEffect, useState } from "react";
+import Loader from "../Components/Loader";
 
 const MoviesPage = () => {
+  const [loading, setLoading] = useState(true);
+  
+  useEffect(() => {
+     setTimeout(() => {
+      setLoading(false);
+    }, 1000);
+  }, []);
+  if(loading){
+    return <Loader/>
+  }
+  
   return (
     <div>
        <h1 style={{textAlign: "center"}}>Movies Page</h1> 

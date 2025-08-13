@@ -5,7 +5,14 @@ import { FaBlog } from "react-icons/fa";
 import { FaPhoneAlt } from "react-icons/fa";
 import React from "react";
 import Navitem from "../data/Navitem";
+import { useTheme } from "../Context/ThemeContext";
 const NavBar = () => {
+      const {theme, setTheme} = useTheme();
+  function handleClick(){
+    setTheme((prevTheme) => (prevTheme === "light" ? "dark" : "light"));
+
+    // alert("Button clicked!")
+  }
   return (
     <div className='nav'>
               <img  src="https://lzd-img-global.slatic.net/us/domino/3b870cb043c7f8a9741cbf66329e294e.png" alt="daraz" className='daraz1' />  
@@ -20,10 +27,13 @@ const NavBar = () => {
                   return(
                     <li key={item.id}>
                       <Link to={item.to}>
-                      <item.icon/>{item.title} </Link>
+                     {/* <item.icon/>*/}{item.title} </Link>
                     </li>
                   )
                 })} 
+                <li>
+                  <button onClick={handleClick}>{theme}</button>
+                </li>
             </ul> 
         </div>
       

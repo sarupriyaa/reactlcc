@@ -27,9 +27,9 @@ const UseState = () => {
   return (
      <div>
        {count} <br />
-       <button type='button' onClick={handleIncrease}>Increase</button>
+       <button type='button' onClick={handleIncrease} className='inc'>Increase</button>
       <br /><br />
-       <button type='button' onClick={handleDecrease}>Decrease</button>
+       <button type='button' onClick={handleDecrease} className='inc'>Decrease</button>
      </div>
     // <div>
     //     {toggle ? "ON" : "OFF"} <br />

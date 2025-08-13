@@ -12,33 +12,37 @@ const Navitem =  [
         id:2,
         title:"About",
         to:"/about",
-        icon:"test",
+        // icon:"",
 	},
 {
         id:3,
         title:"Contact",
         to:"/contact",
-        icon:"test",
+        // icon:"",
 	},
 {
         id:4,
         title:"Blog",
         to:"/blog",
-        icon:"test",
+        // icon:"",
 	},
 {
         id:5,
         title:"MoviesPage",
         to:"/movies",
-        icon:"test",
+        // icon:"",
 	},
 {
         id:6,
-        title:"Login",
+        title:"LoginForm",
         to:"/login",
-        icon:"test",
+        // icon:"",
 	},
-
+        {
+        id:7,
+        title:"Registration",
+        to: "/registration",
+        },
 
 
 ]

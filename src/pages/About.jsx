@@ -1,9 +1,10 @@
 import React from 'react'
+import Logout from '../Components/Logout'
 
 const About = () => {
   return (
     <div>
-      about us
+      <Logout/>
     </div>
   )
 }
